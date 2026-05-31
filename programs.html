@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs & Classes | FITFUSION</title>
+  <!-- SEO & Meta -->
+  <meta name="description" content="Explore FITFUSION classes: Strength, HIIT, Cardio, and Yoga. Access our real-time BMI calculator to discover custom training recommendations.">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION BAR
+       ========================================== -->
+  <header class="header" id="main-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        FIT<span>FUSION</span>
+      </a>
+      
+      <nav class="nav-bar">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="programs.html" class="nav-link active">Programs</a></li>
+          <li><a href="coaches.html" class="nav-link">Coaches</a></li>
+          <li><a href="booking.html" class="nav-link">Book Session</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="booking.html" class="btn-login">Log In</a>
+        <a href="booking.html" class="btn-signup">Sign Up</a>
+      </div>
+
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       SUBPAGE HERO
+       ========================================== -->
+  <section class="subpage-hero" id="programs-hero">
+    <div class="container">
+      <h1 class="subpage-hero-title">Programs & <span class="highlight">Classes</span></h1>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FILTERABLE CLASS GRID
+       ========================================== -->
+  <section class="section" id="class-catalog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Exploration catalog</span>
+        <h2 class="section-title">Discover Our Training Disciplines</h2>
+        <p class="section-desc">Filter our high-fidelity athletic catalog to locate the class structure that best fits your current physical threshold.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-menu" id="catalog-filters">
+        <button class="filter-btn active" data-filter="all">All Disciplines</button>
+        <button class="filter-btn" data-filter="strength">Strength & Power</button>
+        <button class="filter-btn" data-filter="cardio">Cardio Conditioning</button>
+        <button class="filter-btn" data-filter="mind">Mind & somatic</button>
+        <button class="filter-btn" data-filter="hiit">HIIT Circuits</button>
+      </div>
+
+      <!-- Programs Catalog Grid -->
+      <div class="gallery-grid" id="catalog-grid">
+        <!-- Card 1 -->
+        <div class="gallery-card" data-category="mind">
+          <img src="images/program_coaching.png" class="gallery-card-img" alt="Personal coaching session">
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Mentorship</span>
+            <h3 class="gallery-card-title">Personal Coaching</h3>
+            <p class="gallery-card-desc">Work one-on-one with elite trainers who design routines optimized specifically for your biomechanics.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="gallery-card" data-category="mind">
+          <img src="images/program_nutrition.png" class="gallery-card-img" alt="Nutritional Consulting meal prep">
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Dietetics</span>
+            <h3 class="gallery-card-title">Nutritional Counselling</h3>
+            <p class="gallery-card-desc">Consult with registered sports nutritionists to balance macronutrients for peak endurance and recovery.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="gallery-card" data-category="hiit">
+          <img src="images/program_group.png" class="gallery-card-img" alt="Group Training session">
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Community</span>
+            <h3 class="gallery-card-title">Group Training</h3>
+            <p class="gallery-card-desc">Engage in high-motivation group classes that push boundaries and foster community energy.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="gallery-card" data-category="strength">
+          <img src="images/program_strength.png" class="gallery-card-img" alt="Powerlifter lifting barbell">
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Power</span>
+            <h3 class="gallery-card-title">Strength Training</h3>
+            <p class="gallery-card-desc">Master Olympic lifting techniques and high-resistance regimens for maximum torque and power.</p>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="gallery-card" data-category="cardio">
+          <img src="images/program_aerobic.png" class="gallery-card-img" alt="Running treadmill workout">
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Stamina</span>
+            <h3 class="gallery-card-title">Aerobic Workouts</h3>
+            <p class="gallery-card-desc">Strengthen cardiovascular efficiency and expand aerobic capacity with structured endurance drills.</p>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="gallery-card" data-category="hiit">
+          <img src="images/program_assessment.png" class="gallery-card-img" alt="Body Composition Assessment scan">
+          <div class="gallery-card-overlay">
+            <span class="gallery-card-category">Science</span>
+            <h3 class="gallery-card-title">Body Assessment</h3>
+            <p class="gallery-card-desc">Analyze body fat percentages, muscle mass symmetry, and basal metabolic rates using modern sensors.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       INTERACTIVE BMI CALCULATOR WIDGET
+       ========================================== -->
+  <section class="section section-dark bmi-section" id="bmi-calculator-zone">
+    <div class="container">
+      <div class="bmi-grid">
+        <div class="bmi-calculator" id="bmi-box">
+          <span class="section-subtitle">Bio-Metrics</span>
+          <h2 class="bmi-title">Interactive BMI Calculator</h2>
+          
+          <div class="bmi-form-group">
+            <label for="bmi-height" class="bmi-label">Your Height</label>
+            <div class="bmi-input-box">
+              <input type="number" id="bmi-height" class="bmi-input" placeholder="e.g. 175" min="100" max="250" required>
+              <span class="bmi-unit">CM</span>
+            </div>
+          </div>
+
+          <div class="bmi-form-group">
+            <label for="bmi-weight" class="bmi-label">Your Weight</label>
+            <div class="bmi-input-box">
+              <input type="number" id="bmi-weight" class="bmi-input" placeholder="e.g. 70" min="30" max="250" required>
+              <span class="bmi-unit">KG</span>
+            </div>
+          </div>
+
+          <button class="btn bmi-btn" id="bmi-calc-btn">Analyze Biometrics</button>
+        </div>
+
+        <!-- Calculated Outcome Card -->
+        <div class="bmi-result-card" id="bmi-result">
+          <span class="section-subtitle">Your Biometrics</span>
+          <div class="bmi-score-wrapper">
+            <span class="bmi-score" id="bmi-score">22.5</span>
+          </div>
+          <h3 class="bmi-status" id="bmi-status">Normal Weight</h3>
+          <p class="bmi-advice" id="bmi-advice">Incredible! You are in an optimal healthy range. Maintain your superb vitality by balancing HIIT cardio conditioning with strength training classes at our studios.</p>
+          
+          <!-- Neon sliding indicator pointer -->
+          <div class="bmi-bar-container">
+            <div class="bmi-bar-pointer" id="bmi-pointer"></div>
+          </div>
+          <div class="bmi-bar-labels">
+            <span>18.5 (Under)</span>
+            <span>24.9 (Healthy)</span>
+            <span>29.9 (Over)</span>
+            <span>Obese</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CTA NEWSLETTER SECTION
+       ========================================== -->
+  <section class="container section" id="cta-newsletter">
+    <div class="cta-banner">
+      <h2 class="cta-title">Connect Engage Transform</h2>
+      <p class="cta-desc">Subscribe to our newsletter to receive bi-weekly evidence-based athletic insights, professional dietary hacks, and exclusive early booking alerts.</p>
+      
+      <form class="cta-form" id="newsletter-form">
+        <input type="email" class="cta-input" placeholder="Enter your email address" required aria-label="Email Address">
+        <button type="submit" class="cta-btn">Join Now</button>
+      </form>
+      
+      <div class="cta-success-msg" id="newsletter-success"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SITE FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <a href="index.html" class="logo" style="font-size: 2.2rem; margin-bottom: 1rem;">
+          FIT<span>FUSION</span>
+        </a>
+        <p class="footer-text">FITFUSION is an elite, high-performance physical development brand dedicated to sculpting bodies and elevating athletic minds via scientific coaching.</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="programs.html" class="footer-link">Programs</a></li>
+          <li><a href="coaches.html" class="footer-link">Coaches</a></li>
+          <li><a href="booking.html" class="footer-link">Book Now</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title">Programs</h4>
+        <ul class="footer-links">
+          <li><a href="programs.html" class="footer-link">Strength Build</a></li>
+          <li><a href="programs.html" class="footer-link">Cardio Conditioning</a></li>
+          <li><a href="programs.html" class="footer-link">HIIT Training</a></li>
+          <li><a href="programs.html" class="footer-link">Mobility & Yoga</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title">Find Us</h4>
+        <div class="footer-contact">
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>108 Performance Avenue, Sector-7, Athletic Zone</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <span>+1 (555) 382-7729</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>support@fitfusion.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 FITFUSION Gym. All rights reserved. Created with high-contrast energy.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Service</a>
+        <a href="#" class="footer-bottom-link">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

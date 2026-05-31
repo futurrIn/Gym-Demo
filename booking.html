@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Session | FITFUSION</title>
+  <!-- SEO & Meta -->
+  <meta name="description" content="Secure your FITFUSION private training session. Choose a program, assign a coach, check real-time schedule slots, and print your custom VIP pass.">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION BAR
+       ========================================== -->
+  <header class="header" id="main-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        FIT<span>FUSION</span>
+      </a>
+      
+      <nav class="nav-bar">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="programs.html" class="nav-link">Programs</a></li>
+          <li><a href="coaches.html" class="nav-link">Coaches</a></li>
+          <li><a href="booking.html" class="nav-link active">Book Session</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="booking.html" class="btn-login">Log In</a>
+        <a href="booking.html" class="btn-signup">Sign Up</a>
+      </div>
+
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       SUBPAGE HERO
+       ========================================== -->
+  <section class="subpage-hero" id="booking-hero">
+    <div class="container">
+      <h1 class="subpage-hero-title">Book a <span class="highlight">Session</span></h1>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       BOOKING ENGINE INTERFACE
+       ========================================== -->
+  <section class="section" id="booking-engine-section">
+    <div class="container">
+      
+      <!-- Multi-step Form & Summary Grid -->
+      <div class="booking-layout" id="booking-active-wrapper">
+        <div class="booking-form-box" id="booking-multi-form">
+          
+          <!-- Steps Bar Indicators -->
+          <div class="steps-bar" id="form-steps-header">
+            <div class="step-indicator active">
+              <span class="step-num">1</span>
+              <span class="step-label">Program</span>
+            </div>
+            <div class="step-indicator">
+              <span class="step-num">2</span>
+              <span class="step-label">Scheduler</span>
+            </div>
+            <div class="step-indicator">
+              <span class="step-num">3</span>
+              <span class="step-label">Register</span>
+            </div>
+          </div>
+
+          <!-- Step 1: Program & Trainer -->
+          <div class="booking-step active" id="step-1">
+            <h3 class="step-title">Select Program & Mentor</h3>
+            <div class="booking-form-grid">
+              
+              <div class="booking-form-group">
+                <label for="booking-program" class="bmi-label">Choose Training Program</label>
+                <select id="booking-program" class="booking-select">
+                  <option value="" disabled selected>Select a program...</option>
+                  <option value="strength">Strength Build Conditioning</option>
+                  <option value="cardio">Cardio Endurance Conditioning</option>
+                  <option value="yoga">Yoga Flexibility SOMATIC</option>
+                  <option value="hiit">HIIT High Intensity Circuit</option>
+                </select>
+              </div>
+
+              <div class="booking-form-group">
+                <label for="booking-trainer" class="bmi-label">Assign Elite Coach</label>
+                <select id="booking-trainer" class="booking-select">
+                  <option value="" disabled selected>Select a coach...</option>
+                  <option value="danny">Danny Philpot (Strength)</option>
+                  <option value="clara">Clara Albright (Cardio)</option>
+                  <option value="logan">Logan Cooper (Flexibility)</option>
+                </select>
+              </div>
+
+            </div>
+
+            <div class="booking-nav-buttons right-only">
+              <button class="btn btn-primary btn-next">Next Step <i class="fas fa-chevron-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Step 2: Date & Slots -->
+          <div class="booking-step" id="step-2">
+            <h3 class="step-title">Select Date & Time Slot</h3>
+            <div class="booking-form-grid">
+              
+              <div class="booking-form-group booking-form-group-full">
+                <label for="booking-date" class="bmi-label">Choose Session Date</label>
+                <input type="date" id="booking-date" class="booking-input" required>
+              </div>
+
+              <div class="booking-form-group booking-form-group-full">
+                <label class="bmi-label">Available Time Slots</label>
+                <div class="slots-container" id="slots-picker-grid">
+                  <button class="slot-btn" data-slot="08:00 AM - 09:30 AM">08:00 AM</button>
+                  <button class="slot-btn" data-slot="10:00 AM - 11:30 AM">10:00 AM</button>
+                  <button class="slot-btn" data-slot="02:00 PM - 03:30 PM">02:00 PM</button>
+                  <button class="slot-btn" data-slot="04:30 PM - 06:00 PM">04:30 PM</button>
+                  <button class="slot-btn" data-slot="07:00 PM - 08:30 PM">07:00 PM</button>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="booking-nav-buttons">
+              <button class="btn btn-secondary btn-prev"><i class="fas fa-chevron-left"></i> Previous</button>
+              <button class="btn btn-primary btn-next">Next Step <i class="fas fa-chevron-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Step 3: Member Registration -->
+          <div class="booking-step" id="step-3">
+            <h3 class="step-title">Complete Member Registration</h3>
+            <div class="booking-form-grid">
+              
+              <div class="booking-form-group booking-form-group-full">
+                <label for="booking-name" class="bmi-label">Full Name</label>
+                <input type="text" id="booking-name" class="booking-input" placeholder="e.g. John Doe" required>
+              </div>
+
+              <div class="booking-form-group">
+                <label for="booking-email" class="bmi-label">Email Address</label>
+                <input type="email" id="booking-email" class="booking-input" placeholder="e.g. john@example.com" required>
+              </div>
+
+              <div class="booking-form-group">
+                <label for="booking-phone" class="bmi-label">Phone Number</label>
+                <input type="tel" id="booking-phone" class="booking-input" placeholder="e.g. +1 (555) 123-4567" required>
+              </div>
+
+            </div>
+
+            <div class="booking-nav-buttons">
+              <button class="btn btn-secondary btn-prev"><i class="fas fa-chevron-left"></i> Previous</button>
+              <button class="btn btn-primary" id="btn-submit-booking">Secure Session <i class="fas fa-ticket-alt"></i></button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Live Summary Side-Card -->
+        <div class="booking-summary-card" id="booking-summary">
+          <h3 class="summary-title">Reservation Summary</h3>
+          <ul class="summary-list">
+            <li class="summary-item">
+              <span class="summary-label">Selected Program</span>
+              <span class="summary-val highlight">Not Selected</span>
+            </li>
+            <li class="summary-item">
+              <span class="summary-label">Assigned Coach</span>
+              <span class="summary-val">Not Selected</span>
+            </li>
+            <li class="summary-item">
+              <span class="summary-label">Session Date</span>
+              <span class="summary-val">Not Selected</span>
+            </li>
+            <li class="summary-item">
+              <span class="summary-label">Chosen Time Slot</span>
+              <span class="summary-val highlight">Not Selected</span>
+            </li>
+            <li class="summary-item">
+              <span class="summary-label">Member Name</span>
+              <span class="summary-val">Guest User</span>
+            </li>
+          </ul>
+          
+          <div class="summary-total">
+            <span>VIP Trial Pass</span>
+            <span class="highlight">FREE</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUCCESS OUTPUT SCREEN: GENERATED TICKET -->
+      <div class="ticket-success-wrapper" id="booking-ticket-success">
+        <div class="ticket-celebrate-icon">
+          <i class="fas fa-check"></i>
+        </div>
+        <h2 class="ticket-success-title">Session Secured Successfully!</h2>
+        <p class="ticket-success-desc">Congratulations. Your elite training slot is officially locked. Present the digital or printed custom pass below upon arriving at our physical athletic centers.</p>
+        
+        <!-- VIP Ticket Pass -->
+        <div class="vip-ticket" id="generated-vip-pass">
+          
+          <!-- Main Ticket -->
+          <div class="ticket-main-box">
+            <div class="ticket-logo">
+              FIT<span>FUSION</span>
+            </div>
+            
+            <div class="ticket-badge">
+              VIP Pass
+            </div>
+            
+            <h3 class="ticket-prog-name" id="t-program">Strength Build Conditioning</h3>
+            
+            <div class="ticket-details-grid">
+              <div class="ticket-info-item">
+                <span class="ticket-info-label">Elite Coach</span>
+                <span class="ticket-info-val" id="t-coach">Danny Philpot</span>
+              </div>
+              
+              <div class="ticket-info-item">
+                <span class="ticket-info-label">Reservation ID</span>
+                <span class="ticket-info-val highlight" id="t-ticket-id">FF-260527-89A</span>
+              </div>
+              
+              <div class="ticket-info-item">
+                <span class="ticket-info-label">Date & Day</span>
+                <span class="ticket-info-val" id="t-date">Thu, May 28, 2026</span>
+              </div>
+              
+              <div class="ticket-info-item">
+                <span class="ticket-info-label">Time Duration</span>
+                <span class="ticket-info-val highlight" id="t-slot">10:00 AM - 11:30 AM</span>
+              </div>
+
+              <div class="ticket-info-item" style="grid-column: span 2;">
+                <span class="ticket-info-label">Member Details</span>
+                <span class="ticket-info-val" id="t-member">John Doe</span>
+                <span class="ticket-info-label" style="text-transform: none; font-size: 0.72rem; margin-top: 0.2rem;" id="t-email">john@example.com</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Dotted Divider Line -->
+          <div class="ticket-divider-line"></div>
+          
+          <!-- Stub tear-off -->
+          <div class="ticket-stub-box">
+            <div class="ticket-stub-barcode"></div>
+            <div class="ticket-pass-id" id="t-barcode-id">FF-260527-89A</div>
+          </div>
+
+        </div>
+        
+        <div class="ticket-print-buttons">
+          <button class="btn btn-primary" id="btn-print-ticket"><i class="fas fa-print"></i> Print VIP Pass</button>
+          <a href="index.html" class="btn btn-secondary"><i class="fas fa-home"></i> Back to Homepage</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SITE FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <a href="index.html" class="logo" style="font-size: 2.2rem; margin-bottom: 1rem;">
+          FIT<span>FUSION</span>
+        </a>
+        <p class="footer-text">FITFUSION is an elite, high-performance physical development brand dedicated to sculpting bodies and elevating athletic minds via scientific coaching.</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="programs.html" class="footer-link">Programs</a></li>
+          <li><a href="coaches.html" class="footer-link">Coaches</a></li>
+          <li><a href="booking.html" class="footer-link">Book Now</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title">Programs</h4>
+        <ul class="footer-links">
+          <li><a href="programs.html" class="footer-link">Strength Build</a></li>
+          <li><a href="programs.html" class="footer-link">Cardio Conditioning</a></li>
+          <li><a href="programs.html" class="footer-link">HIIT Training</a></li>
+          <li><a href="programs.html" class="footer-link">Mobility & Yoga</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title">Find Us</h4>
+        <div class="footer-contact">
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>108 Performance Avenue, Sector-7, Athletic Zone</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <span>+1 (555) 382-7729</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>support@fitfusion.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 FITFUSION Gym. All rights reserved. Created with high-contrast energy.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Service</a>
+        <a href="#" class="footer-bottom-link">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

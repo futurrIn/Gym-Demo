@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Coaches Directory | FITFUSION</title>
+  <!-- SEO & Meta -->
+  <meta name="description" content="Meet the elite, highly accredited coaches at FITFUSION. Search and filter trainers by specialty including Strength, Cardio, and Calisthenics.">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION BAR
+       ========================================== -->
+  <header class="header" id="main-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        FIT<span>FUSION</span>
+      </a>
+      
+      <nav class="nav-bar">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="programs.html" class="nav-link">Programs</a></li>
+          <li><a href="coaches.html" class="nav-link active">Coaches</a></li>
+          <li><a href="booking.html" class="nav-link">Book Session</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="booking.html" class="btn-login">Log In</a>
+        <a href="booking.html" class="btn-signup">Sign Up</a>
+      </div>
+
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       SUBPAGE HERO
+       ========================================== -->
+  <section class="subpage-hero" id="coaches-hero">
+    <div class="container">
+      <h1 class="subpage-hero-title">Elite <span class="highlight">Coaches</span></h1>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       COACHES REGION WITH FILTERS
+       ========================================== -->
+  <section class="section" id="coaches-catalog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Mentorship Team</span>
+        <h2 class="section-title">Train Under the Best Athletes</h2>
+        <p class="section-desc">Locate an expert coach specialized in your physiological goals. Click on any coach to explore their credentials and training philosophy.</p>
+      </div>
+
+      <!-- Coaches Catalog Cards Grid -->
+      <div class="coaches-track" id="coaches-grid" style="grid-template-columns: repeat(3, 1fr);">
+        
+        <!-- Danny Philpot Card -->
+        <div class="coach-card" 
+             data-name="Danny Philpot" 
+             data-specialty="Strength Training" 
+             data-certs="CSCS Certified Strength Coach, Olympic Lifting Level 2" 
+             data-experience="9 Years Professional Mentorship" 
+             data-bio="Danny focuses on pure mechanical biomechanics, helping athletes build immense power, master compound deadlifts, and optimize lean muscle growth safely.">
+          <div class="coach-image-box">
+            <img src="images/coach_danny.png" class="coach-img" alt="Danny Philpot Strength Coach">
+            <div class="coach-socials">
+              <a href="#" class="coach-social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="coach-social-link"><i class="fab fa-linkedin"></i></a>
+              <a href="#" class="coach-social-link"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="coach-info-box">
+            <span class="coach-specialty">Strength Training</span>
+            <h3 class="coach-name">Danny Philpot</h3>
+            <div class="coach-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>(4.9)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clara Albright Card -->
+        <div class="coach-card" 
+             data-name="Clara Albright" 
+             data-specialty="Cardio Conditioning" 
+             data-certs="NASM Performance Enhancement Spec, Pro Endurance Coach" 
+             data-experience="11 Years Athletic Coaching" 
+             data-bio="Clara designs high-energy cardiovascular conditioning frameworks that improve metabolic thresholds, maximize oxygen capacity, and accelerate fat loss efficiently.">
+          <div class="coach-image-box">
+            <img src="images/coach_clara.png" class="coach-img" alt="Clara Albright Cardio Conditioning Coach">
+            <div class="coach-socials">
+              <a href="#" class="coach-social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="coach-social-link"><i class="fab fa-linkedin"></i></a>
+              <a href="#" class="coach-social-link"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="coach-info-box">
+            <span class="coach-specialty">Cardio Conditioning</span>
+            <h3 class="coach-name">Clara Albright</h3>
+            <div class="coach-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>(5.0)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Logan Cooper Card -->
+        <div class="coach-card" 
+             data-name="Logan Cooper" 
+             data-specialty="Flexibility & Calisthenics" 
+             data-certs="ACE Certified Trainer, Calisthenics Master Specialist" 
+             data-experience="8 Years Somatic Training" 
+             data-bio="Logan emphasizes somatic calisthenics and joint durability. He helps members build severe core stability, master handstands, and resolve muscular alignment issues.">
+          <div class="coach-image-box">
+            <img src="images/coach_logan.png" class="coach-img" alt="Logan Cooper Calisthenics Coach">
+            <div class="coach-socials">
+              <a href="#" class="coach-social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="coach-social-link"><i class="fab fa-linkedin"></i></a>
+              <a href="#" class="coach-social-link"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="coach-info-box">
+            <span class="coach-specialty">Flexibility & Calisthenics</span>
+            <h3 class="coach-name">Logan Cooper</h3>
+            <div class="coach-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>(4.8)</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       INTERACTIVE BIO MODAL BOX (GLASSMORPHIC)
+       ========================================== -->
+  <div class="modal-overlay" id="coach-modal">
+    <div class="modal-box">
+      <div class="modal-close"><i class="fas fa-times"></i></div>
+      
+      <div class="modal-content-grid">
+        <div class="modal-img-box">
+          <img src="" id="modal-coach-img" alt="Coach Detail portrait">
+        </div>
+        
+        <div class="modal-body-box">
+          <span class="modal-specialty" id="modal-specialty">Strength Training</span>
+          <h2 class="modal-name" id="modal-name">Coach Name</h2>
+          
+          <ul class="modal-details">
+            <li class="modal-detail-item">
+              <strong>Credentials:</strong> <span id="modal-cert">Certified</span>
+            </li>
+            <li class="modal-detail-item">
+              <strong>Experience:</strong> <span id="modal-exp">8+ Years</span>
+            </li>
+          </ul>
+          
+          <p class="modal-bio" id="modal-bio">Personal coaching biography and professional training philosophy details are displayed dynamically.</p>
+          
+          <a href="booking.html" class="btn btn-primary" style="padding: 0.9rem 2.2rem; font-size: 0.88rem; width: max-content;">Book Session Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       CTA NEWSLETTER SECTION
+       ========================================== -->
+  <section class="container section" id="cta-newsletter">
+    <div class="cta-banner">
+      <h2 class="cta-title">Connect Engage Transform</h2>
+      <p class="cta-desc">Subscribe to our newsletter to receive bi-weekly evidence-based athletic insights, professional dietary hacks, and exclusive early booking alerts.</p>
+      
+      <form class="cta-form" id="newsletter-form">
+        <input type="email" class="cta-input" placeholder="Enter your email address" required aria-label="Email Address">
+        <button type="submit" class="cta-btn">Join Now</button>
+      </form>
+      
+      <div class="cta-success-msg" id="newsletter-success"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SITE FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <a href="index.html" class="logo" style="font-size: 2.2rem; margin-bottom: 1rem;">
+          FIT<span>FUSION</span>
+        </a>
+        <p class="footer-text">FITFUSION is an elite, high-performance physical development brand dedicated to sculpting bodies and elevating athletic minds via scientific coaching.</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="programs.html" class="footer-link">Programs</a></li>
+          <li><a href="coaches.html" class="footer-link">Coaches</a></li>
+          <li><a href="booking.html" class="footer-link">Book Now</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title">Programs</h4>
+        <ul class="footer-links">
+          <li><a href="programs.html" class="footer-link">Strength Build</a></li>
+          <li><a href="programs.html" class="footer-link">Cardio Conditioning</a></li>
+          <li><a href="programs.html" class="footer-link">HIIT Training</a></li>
+          <li><a href="programs.html" class="footer-link">Mobility & Yoga</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title">Find Us</h4>
+        <div class="footer-contact">
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>108 Performance Avenue, Sector-7, Athletic Zone</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <span>+1 (555) 382-7729</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>support@fitfusion.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 FITFUSION Gym. All rights reserved. Created with high-contrast energy.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Service</a>
+        <a href="#" class="footer-bottom-link">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
